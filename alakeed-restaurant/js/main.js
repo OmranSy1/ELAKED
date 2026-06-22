@@ -649,14 +649,13 @@
     /* ============================================ */
     /* ========== تأثير Parallax للفيديو ========== */
     /* ============================================ */
-    window.addEventListener('scroll', function () {
-        const scrolled = window.pageYOffset;
-        const heroVideo = document.querySelector('.hero-video');
-        if (heroVideo && scrolled < window.innerHeight) {
-            heroVideo.style.transform = 'translate(-50%, calc(-50% + ' + (scrolled * 0.3) + 'px))';
-        }
-    });
+  document.addEventListener('DOMContentLoaded', function () {
+    const heroVideo = document.querySelector('.hero-video');
 
+    if (heroVideo) {
+        heroVideo.style.transform = 'none';
+    }
+});
     /* ============================================ */
     /* ========== كونسول رسالة ترحيبية =========== */
     /* ============================================ */
