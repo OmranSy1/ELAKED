@@ -1,0 +1,1352 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <!-- ============================================ -->
+    <!-- =========== META TAGS الأساسية ============ -->
+    <!-- ============================================ -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0a0a0a">
+
+    <!-- ===== SEO Meta Tags ===== -->
+    <meta name="description" content="مطعم العكيد - أشهى المأكولات الشامية والمشاوي الشرقية في داريا، ريف دمشق، سوريا. نقدم أطباقاً تقليدية بأجود المكونات وأفضل النكهات.">
+    <meta name="keywords" content="مطعم العكيد, مطعم سوري, مأكولات شامية, مشاوي, فتوش, تبولة, كباب, شاورما, حلويات شرقية, داريا, ريف دمشق, سوريا">
+    <meta name="author" content="مطعم العكيد">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Arabic">
+    <meta name="revisit-after" content="7 days">
+
+    <!-- ===== Open Graph Tags (للمشاركة على فيسبوك والسوشيال ميديا) ===== -->
+    <meta property="og:type" content="restaurant">
+    <meta property="og:title" content="مطعم العكيد | أشهى المأكولات الشامية">
+    <meta property="og:description" content="أشهى المأكولات الشامية والمشاوي الشرقية بأجود المكونات في داريا - ريف دمشق">
+    <!-- ⚠️ استبدل الصورة أدناه بصورة شعار المطعم أو صورة رئيسية -->
+    <meta property="og:image" content="assets/logo.png">
+    <meta property="og:url" content="https://alakeed-restaurant.com">
+    <meta property="og:locale" content="ar_SY">
+    <meta property="og:site_name" content="مطعم العكيد">
+
+    <!-- ===== Twitter Card Tags ===== -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="مطعم العكيد | أشهى المأكولات الشامية">
+    <meta name="twitter:description" content="أشهى المأكولات الشامية والمشاوي الشرقية بأجود المكونات">
+    <meta name="twitter:image" content="assets/logo.png">
+
+    <!-- ============================================ -->
+    <!-- ========== Favicon - استبدل لاحقاً ======== -->
+    <!-- ============================================ -->
+    <link rel="icon" type="image/x-icon" href="assets/logo.png">
+    <link rel="apple-touch-icon" href="assets/logo.png">
+
+    <!-- ============================================ -->
+    <!-- ========== عنوان الموقع =================== -->
+    <!-- ============================================ -->
+    <title>مطعم العكيد | أشهى المأكولات الشامية - داريا ريف دمشق</title>
+
+    <!-- ============================================ -->
+    <!-- ========== خطوط Google Fonts ============== -->
+    <!-- ============================================ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Amiri:wght@400;700&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <!-- ============================================ -->
+    <!-- ========== Font Awesome Icons ============= -->
+    <!-- ============================================ -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- ============================================ -->
+    <!-- ========== ملف CSS الرئيسي =============== -->
+    <!-- ============================================ -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ============================================ -->
+    <!-- ============ شاشة الافتتاح =============== -->
+    <!-- ============================================ -->
+    <!-- تظهر لمدة ثانية واحدة ثم تختفي تدريجياً -->
+    <div class="splash-screen" id="splashScreen">
+        <div class="splash-content">
+            <!-- ⚠️ استبدل src بأيقونة أو شعار مؤقت، ثم استبدله بشعار المطعم الحقيقي -->
+            <img src="assets/logo.png" alt="Logo" class="splash-logo">
+            <h1 class="splash-title">العكيد</h1>
+            <p class="splash-subtitle">مذاق الشام الأصيل</p>
+            <div class="splash-loader">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- ============ زر العودة للأعلى ============ -->
+    <!-- ============================================ -->
+    <button class="scroll-top" id="scrollTop" aria-label="العودة للأعلى">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ============================================ -->
+    <!-- ============ شريط التنقل ================== -->
+    <!-- ============================================ -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <!-- ⚠️ استبدل src بصورة الشعار الفعلي لاحقاً -->
+                <img src="assets/logo.png" alt="Logo" class="logo-img">
+                <span class="logo-text">العكيد</span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">الرئيسية</a></li>
+                    <li><a href="#about" class="nav-link">من نحن</a></li>
+                    <li><a href="#menu" class="nav-link">القائمة</a></li>
+                    <li><a href="#gallery" class="nav-link">المعرض</a></li>
+                    <li><a href="#testimonials" class="nav-link">آراء العملاء</a></li>
+                    <li><a href="#contact" class="nav-link">تواصل معنا</a></li>
+                </ul>
+            </nav>
+
+           <!-- <div class="nav-actions">
+                <a href="#contact" class="btn-reserve">احجز طاولتك</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div> -->
+        </div>
+    </header>
+
+    <!-- ============================================ -->
+<!-- ============ قسم Hero الرئيسي ============ -->
+<!-- ============================================ -->
+<section class="hero" id="home">
+    <!-- فيديو الخلفية - ثابت Full Screen -->
+    <!-- ⚠️ استبدل src بمسار ملف الفيديو الفعلي -->
+    <video class="hero-video" autoplay muted loop playsinline poster="#">
+        <source src="assets/hero.mp4" type="video/mp4">
+    </video>
+
+    <!-- طبقة التغطية الشفافة - ثابتة أيضاً -->
+    <div class="hero-overlay"></div>
+
+    <!-- المحتوى - يتحرك مع التمرير -->
+    <div class="hero-content">
+        <span class="hero-badge">مرحباً بكم في</span>
+        <h1 class="hero-title">مطعم <span class="gold-text">العكيد</span></h1>
+        <p class="hero-subtitle">أشهى المأكولات الشامية والمشاوي الشرقية بأجود المكونات</p>
+        <p class="hero-location"><i class="fas fa-map-marker-alt"></i> داريا - ريف دمشق - سوريا</p>
+        <div class="hero-buttons">
+            <a href="#menu" class="btn btn-primary">عرض القائمة</a>
+            <a href="#contact" class="btn btn-secondary">تواصل معنا</a>
+        </div>
+        <!-- سهم التمرير -->
+        <div class="hero-scroll">
+            <a href="#about" aria-label="اسحب للأسفل">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+    <!-- ============================================ -->
+    <!-- ============ قسم من نحن =================== -->
+    <!-- ============================================ -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">تعرف علينا</span>
+                <h2 class="section-title">قصة <span class="gold-text">العكيد</span></h2>
+                <div class="section-divider">
+                    <span></span>
+                    <i class="fas fa-utensils"></i>
+                    <span></span>
+                </div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-image" data-aos="fade-left">
+                    <div class="about-image-wrapper">
+                        <!-- ⚠️ استبدل src بصورة المطعم لاحقاً -->
+                        <img src="#" alt="Restaurant" loading="lazy">
+                        <div class="experience-badge">
+                            <span class="exp-number">+25</span>
+                            <span class="exp-text">عاماً من الخبرة</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-text" data-aos="fade-right">
+                    <h3>مذاق الشام الأصيل منذ عام 1998</h3>
+                    <p>
+                        في قلب <strong>داريا بريف دمشق</strong>، بدأنا رحلتنا بحلم بسيط: تقديم أشهى المأكولات الشامية
+                        الأصيلة بنكهات تذكركم ببيوت الجدات وأمسيات الشام الدافئة. نحن في <strong>مطعم العكيد</strong>
+                        نؤمن أن الطعام ليس مجرد وجبة، بل هو تجربة تجمع العائلة والأصدقاء حول مائدة واحدة.
+                    </p>
+                    <p>
+                        نختار أجود المكونات الطازجة من السوق المحلي يومياً، ونعتمد على أمهر الطهاة الذين يتقنون
+                        فنون الطبخ الشامي التقليدي. من <strong>المشاوي الشرقية</strong> إلى <strong>المقبلات</strong>
+                        و<strong>الحلويات</strong>، كل طبق يُحضَّر بعناية فائقة ليقدم لكم تجربة لا تُنسى.
+                    </p>
+
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-fire"></i>
+                            <h4>مكونات طازجة</h4>
+                            <p>نختار أجود المواد يومياً</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-award"></i>
+                            <h4>جودة عالية</h4>
+                            <p>معايير نظافة صارمة</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-users"></i>
+                            <h4>فريق محترف</h4>
+                            <p>طهاة بخبرة طويلة</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-heart"></i>
+                            <h4>نكهة أصيلة</h4>
+                            <p>وصفات شامية تقليدية</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- ============ قسم قائمة الطعام =========== -->
+    <!-- ============================================ -->
+    <section class="menu section" id="menu">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">اكتشف أطباقنا</span>
+                <h2 class="section-title">قائمة <span class="gold-text">الطعام</span></h2>
+                <div class="section-divider">
+                    <span></span>
+                    <i class="fas fa-utensils"></i>
+                    <span></span>
+                </div>
+            </div>
+
+            <!-- أزرار تصفية القائمة -->
+            <div class="menu-filters" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="bizza">بيتزا</button>
+                <button class="filter-btn" data-filter="appetizers">مناقيش</button>
+                <button class="filter-btn" data-filter="sandwiches">سناكس</button>
+              <!--  <button class="filter-btn" data-filter="desserts">الحلويات</button>  -->
+            </div>
+
+            <!-- شبكة بطاقات المنتجات -->
+            <div class="menu-grid">
+                <!-- 1. كباب حلبي -->
+                <div class="menu-card" data-category="bizza" data-aos="fade-up">
+                    <div class="menu-image">
+                        <!-- ⚠️ استبدل src بصورة المنتج لاحقاً -->
+                        <img src="#" alt="كباب حلبي" loading="lazy">
+                        <span class="menu-badge">الأكثر طلباً</span>
+                    </div>
+                    <div class="menu-info">
+                        <h3>كباب حلبي</h3>
+                        <p>لحم غنم مفروم طازج مع بهارات حلب الأصلية، مشوي على الفحم</p>
+                        <div class="menu-footer">
+                            <span class="menu-price">120,000 <small>ل.س</small></span>
+                            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. شيش طاووق -->
+                <div class="menu-card" data-category="bizza" data-aos="fade-up" data-aos-delay="50">
+                    <div class="menu-image">
+                        <img src="#" alt="شيش طاووق" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <h3>شيش طاووق</h3>
+                        <p>دجاج متبّل باللبن والبهارات، مشوي على الفحم حتى الكمال</p>
+                        <div class="menu-footer">
+                            <span class="menu-price">95,000 <small>ل.س</small></span>
+                            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. مشاوي مشكلة -->
+                <div class="menu-card" data-category="bizza" data-aos="fade-up" data-aos-delay="100">
+                    <div class="menu-image">
+                        <img src="#" alt="مشاوي مشكلة" loading="lazy">
+                        <span class="menu-badge">عروض</span>
+                    </div>
+                    <div class="menu-info">
+                        <h3>مشاوي مشكلة</h3>
+                        <p>تشكيلة فاخرة من اللحوم المشوية: كباب، شيش، ريش، دجاج</p>
+                        <div class="menu-footer">
+                            <span class="menu-price">250,000 <small>ل.س</small></span>
+                            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. فتوش -->
+                <div class="menu-card" data-category="appetizers" data-aos="fade-up" data-aos-delay="150">
+                    <div class="menu-image">
+                        <img src="assets/محمرة.jpg" alt="فتوش" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <h3>فتوش</h3>
+                        <p>سلطة شامية بالخضار الطازجة والخبز المحمص والخلطة السرية</p>
+                        <div class="menu-footer">
+                            <span class="menu-price">25,000 <small>ل.س</small></span>
+                            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. تبولة -->
+                <div class="menu-card" data-category="appetizers" data-aos="fade-up">
+                    <div class="menu-image">
+                        <img src="assets/زعتر.jpg" alt="تبولة" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <h3>تبولة</h3>
+                        <p>برغل ناعم مع البقدونس، الطماطم، النعناع وعصير الليمون الطازج</p>
+                        <div class="menu-footer">
+                            <span class="menu-price">22,000 <small>ل.س</small></span>
+                            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. حمص -->
+                <div class="menu-card" data-category="appetizers" data-aos="fade-up" data-aos-delay="50">
+                    <div class="menu-image">
+                        <img src="#" alt="حمص" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <h3>حمص بالطحينة</h3>
+                        <p>حمص كريمي بطحينة السمسم وزيت الزيتون البكر</p>
+                        <div class="menu-footer">
+                            <span class="menu-price">20,000 <small>ل.س</small></span>
+                            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 7. شاورما لحم -->
+                <div class="menu-card" data-category="sandwiches" data-aos="fade-up" data-aos-delay="100">
+                    <div class="menu-image">
+                        <img src="#" alt="شاورما لحم" loading="lazy">
+                        <span class="menu-badge">مميز</span>
+                    </div>
+                    <div class="menu-info">
+                        <h3>شاورما لحم</h3>
+                        <p>شاورما لحم غنم بصوص الثوم والخضار، مقدمة في خبز صاج طازج</p>
+                        <div class="menu-footer">
+                            <span class="menu-price">35,000 <small>ل.س</small></span>
+                            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 8. شاورما دجاج -->
+                <div class="menu-card" data-category="sandwiches" data-aos="fade-up" data-aos-delay="150">
+                    <div class="menu-image">
+                        <img src="#" alt="شاورما دجاج" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <h3>شاورما دجاج</h3>
+                        <p>شرائح دجاج متبلة بالبهارات الشرقية مع خضار وصوص خاص</p>
+                        <div class="menu-footer">
+                            <span class="menu-price">30,000 <small>ل.س</small></span>
+                            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 9. مناقيش -->
+                <div class="menu-card" data-category="sandwiches" data-aos="fade-up">
+                    <div class="menu-image">
+                        <img src="#" alt="مناقيش" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <h3>مناقيش</h3>
+                        <p>عجينة طازجة محشوة بالزعتر الأخضر أو اللحم المفروم أو الجبنة</p>
+                        <div class="menu-footer">
+                            <span class="menu-price">18,000 <small>ل.س</small></span>
+                            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 10. كبة شامية -->
+                <div class="menu-card" data-category="appetizers" data-aos="fade-up" data-aos-delay="50">
+                    <div class="menu-image">
+                        <img src="#" alt="كبة شامية" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <h3>كبة شامية</h3>
+                        <p>أقراص البرغل المحشوة باللحم المفروم والصنوبر المحمص</p>
+                        <div class="menu-footer">
+                            <span class="menu-price">40,000 <small>ل.س</small></span>
+                            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 11. عصائر طبيعية -->
+                <div class="menu-card" data-category="desserts" data-aos="fade-up" data-aos-delay="100">
+                    <div class="menu-image">
+                        <img src="#" alt="عصائر طبيعية" loading="lazy">
+                    </div>
+                    <div class="menu-info">
+                        <h3>عصائر طبيعية</h3>
+                        <p>تشكيلة منعشة من العصائر الطازجة: برتقال، ليمون، رمان، لوز</p>
+                        <div class="menu-footer">
+                            <span class="menu-price">15,000 <small>ل.س</small></span>
+                            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 12. حلويات شرقية -->
+                <div class="menu-card" data-category="desserts" data-aos="fade-up" data-aos-delay="150">
+                    <div class="menu-image">
+                        <img src="#" alt="حلويات شرقية" loading="lazy">
+                        <span class="menu-badge">مميز</span>
+                    </div>
+                    <div class="menu-info">
+                        <h3>حلويات شرقية</h3>
+                        <p>تشكيلة فاخرة: بقلاوة، كنافة، مهلبية، معكرون، قطايف</p>
+                        <div class="menu-footer">
+                            <span class="menu-price">30,000 <small>ل.س</small></span>
+                            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- ============ قسم معرض الصور ============== -->
+    <!-- ============================================ -->
+    <section class="gallery section" id="gallery">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">لمحة من أجوائنا</span>
+                <h2 class="section-title">معرض <span class="gold-text">الصور</span></h2>
+                <div class="section-divider">
+                    <span></span>
+                    <i class="fas fa-camera"></i>
+                    <span></span>
+                </div>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- 8 صور للمعرض - استبدل src بصور حقيقية لاحقاً -->
+                <div class="gallery-item large" data-aos="zoom-in">
+                    <img src="#" alt="Gallery" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="50">
+                    <img src="#" alt="Gallery" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="#" alt="Gallery" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="150">
+                    <img src="#" alt="Gallery" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item large" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="#" alt="Gallery" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="250">
+                    <img src="#" alt="Gallery" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="#" alt="Gallery" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="350">
+                    <img src="#" alt="Gallery" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- ============ قسم آراء العملاء ============= -->
+    <!-- ============================================ -->
+    <section class="testimonials section" id="testimonials">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">ماذا يقول ضيوفنا</span>
+                <h2 class="section-title">آراء <span class="gold-text">العملاء</span></h2>
+                <div class="section-divider">
+                    <span></span>
+                    <i class="fas fa-star"></i>
+                    <span></span>
+                </div>
+            </div>
+
+            <div class="testimonials-slider" id="testimonialsSlider">
+                <div class="testimonial-track">
+                    <!-- تقييم 1 -->
+                    <div class="testimonial-card">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-right"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "تجربة لا تُنسى! المشاوي كانت على أعلى مستوى والنكهة تذكرني بأمسيات الشام.
+                            الخدمة ممتازة والجو العام في المطعم يبعث على الراحة. أنصح بشدة بزيارتهم."
+                        </p>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">أ</div>
+                            <div class="author-info">
+                                <h4>أحمد الحموي</h4>
+                                <span>ضيف مميز</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- تقييم 2 -->
+                    <div class="testimonial-card">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-right"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "أفضل مطعم شامي في المنطقة! الفتوش والتبولة طازجة جداً، والكباب الحلبي
+                            يضاهي أرقى المطاعم. الأسعار معقولة جداً مقارنة بالجودة العالية."
+                        </p>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">س</div>
+                            <div class="author-info">
+                                <h4>سارة الدمشقية</h4>
+                                <span>زبونة دائمة</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- تقييم 3 -->
+                    <div class="testimonial-card">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-right"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "احتفلنا بعائلتنا في مطعم العكيد وكانت تجربة رائعة! الحلويات الشرقية لذيذة
+                            جداً والخدمة كانت في غاية الاحترافية. شكراً لكم على هذه اللحظات الجميلة."
+                        </p>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">خ</div>
+                            <div class="author-info">
+                                <h4>خالد العبدالله</h4>
+                                <span>منظم مناسبات</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- أزرار التحكم في السلايدر -->
+                <div class="slider-controls">
+                    <button class="slider-btn prev" id="prevBtn" aria-label="السابق">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                    <div class="slider-dots" id="sliderDots"></div>
+                    <button class="slider-btn next" id="nextBtn" aria-label="التالي">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- ============ قسم التواصل ================== -->
+    <!-- ============================================ -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">نحب نسمع منك</span>
+                <h2 class="section-title">تواصل <span class="gold-text">معنا</span></h2>
+                <div class="section-divider">
+                    <span></span>
+                    <i class="fas fa-envelope"></i>
+                    <span></span>
+                </div>
+            </div>
+
+            <div class="contact-grid">
+                <!-- معلومات التواصل -->
+                <div class="contact-info" data-aos="fade-left">
+                    <h3>معلومات التواصل</h3>
+                    <p>نحن هنا لخدمتك. لا تتردد في التواصل معنا لأي استفسار أو حجز.</p>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>العنوان</h4>
+                            <!-- ⚠️ استبدل بالعنوان الفعلي -->
+                            <p>داريا - ريف دمشق - سوريا</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>الهاتف</h4>
+                            <!-- ⚠️ استبدل برقم الهاتف الفعلي -->
+                            <p><a href="tel:+963900000000" dir="ltr">+963 9XX 1XX XXX</a></p>
+                            <p><a href="tel:+963901000000" dir="ltr">+963 9XX XXX XXX</a></p>
+
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>واتساب</h4>
+                            <!-- ⚠️ استبدل برقم الواتساب الفعلي -->
+                            <p><a href="https://wa.me/963900000000" dir="ltr">+963 9XX XXX XXX</a></p>
+                        
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>البريد الإلكتروني</h4>
+                            <!-- ⚠️ استبدل بالبريد الفعلي -->
+                            <p><a href="mailto:info@alakid.com">info@alakid.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>أوقات العمل</h4>
+                            <p>يومياً من 9 صباحاً حتى 1 منتصف الليل</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- نموذج التواصل 
+                <div class="contact-form-wrapper" data-aos="fade-right">
+                    <h3>أرسل لنا رسالة</h3>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" required placeholder="الاسم الكامل">
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" required placeholder="البريد الإلكتروني">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="tel" id="phone" name="phone" placeholder="رقم الهاتف">
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="subject" name="subject" required placeholder="الموضوع">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required placeholder="رسالتك"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-paper-plane"></i> إرسال الرسالة
+                        </button>
+                    </form>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- ============ قسم السوشيال ميديا ========== -->
+    <!-- ============================================ -->
+    <section class="social section" id="social">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">ابقَ على تواصل</span>
+                <h2 class="section-title">تابعنا على <span class="gold-text">السوشيال ميديا</span></h2>
+                <div class="section-divider">
+                    <span></span>
+                    <i class="fas fa-share-alt"></i>
+                    <span></span>
+                </div>
+            </div>
+
+            <!-- ⚠️ استبدل href="#" بروابط حساباتك الفعلية على كل منصة -->
+            <div class="social-icons" data-aos="zoom-in">
+                <a href="#" class="social-icon facebook" aria-label="Facebook" target="_blank" rel="noopener">
+                    <i class="fab fa-facebook-f"></i>
+                    <span>Facebook</span>
+                </a>
+                <a href="#" class="social-icon instagram" aria-label="Instagram" target="_blank" rel="noopener">
+                    <i class="fab fa-instagram"></i>
+                    <span>Instagram</span>
+                </a>
+                <a href="#" class="social-icon tiktok" aria-label="TikTok" target="_blank" rel="noopener">
+                    <i class="fab fa-tiktok"></i>
+                    <span>TikTok</span>
+                </a>
+                <a href="#" class="social-icon whatsapp" aria-label="WhatsApp" target="_blank" rel="noopener">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>WhatsApp</span>
+                </a>
+                <a href="#" class="social-icon telegram" aria-label="Telegram" target="_blank" rel="noopener">
+                    <i class="fab fa-telegram-plane"></i>
+                    <span>Telegram</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- ============ قسم الموقع الجغرافي ========= -->
+    <!-- ============================================ -->
+    <section class="map-section" id="location">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">موقعنا</span>
+                <h2 class="section-title">موقعنا على <span class="gold-text">الخريطة</span></h2>
+                <div class="section-divider">
+                    <span></span>
+                    <i class="fas fa-map-marked-alt"></i>
+                    <span></span>
+                </div>
+            </div>
+
+            <div class="map-wrapper" data-aos="zoom-in">
+                <!-- ⚠️ استبدل src برابط Google Maps Embed الفعلي لموقع المطعم -->
+                <!-- اذهب إلى Google Maps -> Share -> Embed a map -> انسخ الـ iframe هنا -->
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13351.234567890!2d36.2351!3d33.4567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzPCsDI3JzI0LjEiTiAzNsKwMTQnMDYuNCJF!5e0!3m2!1sar!2ssy!4v1234567890"
+                    width="100%"
+                    height="450"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="موقع مطعم العكيد">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- ============ الفوتر ======================= -->
+    <!-- ============================================ -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- العمود الأول: عن المطعم -->
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <!-- ⚠️ استبدل src بشعار المطعم -->
+                        <img src="assets/logo.png" alt="Logo" class="footer-logo-img">
+                        <h3>العكيد</h3>
+                    </div>
+                    <p>
+                        مطعم العكيد - مذاق الشام الأصيل. نقدم لكم أشهى المأكولات الشامية
+                        والمشاوي الشرقية بأجود المكونات وأفضل النكهات منذ عام 1998.
+                    </p>
+                </div>
+
+                <!-- العمود الثاني: روابط سريعة -->
+                <div class="footer-col">
+                    <h4>روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home"><i class="fas fa-chevron-left"></i> الرئيسية</a></li>
+                        <li><a href="#about"><i class="fas fa-chevron-left"></i> من نحن</a></li>
+                        <li><a href="#menu"><i class="fas fa-chevron-left"></i> قائمة الطعام</a></li>
+                        <li><a href="#gallery"><i class="fas fa-chevron-left"></i> معرض الصور</a></li>
+                        <li><a href="#testimonials"><i class="fas fa-chevron-left"></i> آراء العملاء</a></li>
+                        <li><a href="#contact"><i class="fas fa-chevron-left"></i> تواصل معنا</a></li>
+                    </ul>
+                </div>
+
+                <!-- العمود الثالث: معلومات التواصل -->
+                <div class="footer-col">
+                    <h4>معلومات التواصل</h4>
+                    <ul class="footer-contact">
+                        <!-- ⚠️ استبدل ببيانات التواصل الفعلية -->
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>داريا - ريف دمشق - سوريا</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <a href="tel:+963900000000" dir="ltr">+963 9XX XXX XXX</a>
+                        </li>
+                        <li>
+                            <i class="fab fa-whatsapp"></i>
+                            <a href="https://wa.me/963900000000" dir="ltr">+963 9XX XXX XXX</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@alakid.com">info@alakid.com</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>يومياً 10 ص - 12 منتصف الليل</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- العمود الرابع: السوشيال ميديا -->
+                <div class="footer-col">
+                    <h4>تابعنا</h4>
+                    <p>اشترك في صفحاتنا للاطلاع على آخر العروض والأطباق الجديدة.</p>
+                    <!-- ⚠️ استبدل href="#" بروابط حساباتك الفعلية -->
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="TikTok" target="_blank" rel="noopener"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" aria-label="Telegram" target="_blank" rel="noopener"><i class="fab fa-telegram-plane"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- شريط حقوق النشر -->
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة &copy; <span id="currentYear">2026</span> <strong>عمران</strong> - صُمم بحب في سوريا</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================ -->
+    <!-- ========== ملف JavaScript الرئيسي ======== -->
+    <!-- ============================================ -->
+    <script src="js/main.js"></script>
+
+<script>
+
+(function () {
+  "use strict";
+
+  // 检查是否在 iframe 中
+  if (window.self === window.top) {
+    return; // 不在 iframe 中，不执行
+  }
+
+  // 检查是否已经初始化过
+  if (window.__iframeHighlightInitialized) {
+    return;
+  }
+  window.__iframeHighlightInitialized = true;
+  console.log("Iframe 高亮脚本已加载");
+
+  // 创建高亮覆盖层
+  var overlay = document.createElement("div");
+  overlay.id = "iframe-highlight-overlay";
+  overlay.style.cssText = "\n    position: fixed;\n    top: 0;\n    left: 0;\n    width: 100vw;\n    height: 100vh;\n    pointer-events: none;\n    z-index: 999999;\n    overflow: hidden;\n  ";
+
+  // 创建悬停高亮框（虚线边框）
+  var highlightBox = document.createElement("div");
+  highlightBox.id = "iframe-highlight-box";
+  highlightBox.style.cssText = "\n    position: absolute;\n    border: 2px dashed #007AFF;\n    background: rgba(0, 122, 255, 0.08);\n    pointer-events: none;\n    display: none;\n    transition: all 0.1s ease;\n    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.8);\n    border-radius: 2px;\n  ";
+
+  // 创建选中节点的常驻高亮框（实线边框）
+  var selectedBox = document.createElement("div");
+  selectedBox.id = "iframe-selected-box";
+  selectedBox.style.cssText = "\n    position: absolute;\n    border: 2px solid #007AFF;\n    pointer-events: none;\n    display: none;\n    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.9), 0 0 8px rgba(255, 107, 53, 0.4);\n    border-radius: 2px;\n    z-index: 1000000;\n  ";
+
+  // 创建悬停标签显示
+  var tagLabel = document.createElement("div");
+  tagLabel.id = "iframe-tag-label";
+  tagLabel.style.cssText = "\n    position: absolute;\n    background: #007AFF;\n    color: white;\n    padding: 2px 6px;\n    font-size: 11px;\n    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;\n    border-radius: 2px;\n    pointer-events: none;\n    display: none;\n    white-space: nowrap;\n    z-index: 1000001;\n    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);\n    font-weight: 500;\n  ";
+
+  // 创建选中节点标签
+  var selectedLabel = document.createElement("div");
+  selectedLabel.id = "iframe-selected-label";
+  selectedLabel.style.cssText = "\n    position: absolute;\n    background: #007AFF;\n    color: white;\n    padding: 3px 8px;\n    font-size: 11px;\n    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;\n    border-radius: 3px;\n    pointer-events: none;\n    display: none;\n    white-space: nowrap;\n    z-index: 1000002;\n    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);\n    font-weight: 600;\n  ";
+  overlay.appendChild(highlightBox);
+  overlay.appendChild(selectedBox);
+  overlay.appendChild(tagLabel);
+  overlay.appendChild(selectedLabel);
+  document.body.appendChild(overlay);
+
+  // 存储当前选中的元素
+  var selectedElement = null;
+  var highlightEnabled = false;
+
+  // 更新选中元素的高亮显示
+  function updateSelectedHighlight(element) {
+    console.log("updateSelectedHighlight called with:", element);
+    if (!element) {
+      selectedBox.style.display = "none";
+      selectedLabel.style.display = "none";
+      selectedElement = null;
+      console.log("Cleared selected highlight");
+      return;
+    }
+    selectedElement = element;
+    var rect = element.getBoundingClientRect();
+    console.log("Selected element rect:", rect);
+
+    // 更新选中高亮框位置
+    selectedBox.style.display = "block";
+    selectedBox.style.left = "".concat(rect.left - 2, "px");
+    selectedBox.style.top = "".concat(rect.top - 2, "px");
+    selectedBox.style.width = "".concat(rect.width + 4, "px");
+    selectedBox.style.height = "".concat(rect.height + 4, "px");
+
+    // 更新选中标签位置和内容
+    selectedLabel.style.display = "block";
+    selectedLabel.textContent = "\u2713 <".concat(element.tagName.toLowerCase(), ">");
+
+    // 计算标签位置，确保不超出视窗
+    var labelTop = rect.top - 28;
+    var labelLeft = rect.left;
+
+    // 如果标签会超出顶部，显示在元素下方
+    if (labelTop < 5) {
+      labelTop = rect.bottom + 5;
+    }
+
+    // 如果标签会超出右侧，向左调整
+    var labelWidth = selectedLabel.offsetWidth || 100; // 预估宽度
+    if (labelLeft + labelWidth > window.innerWidth - 10) {
+      labelLeft = window.innerWidth - labelWidth - 10;
+    }
+    selectedLabel.style.left = "".concat(Math.max(5, labelLeft), "px");
+    selectedLabel.style.top = "".concat(labelTop, "px");
+    console.log("Selected highlight positioned at:", {
+      left: selectedBox.style.left,
+      top: selectedBox.style.top,
+      width: selectedBox.style.width,
+      height: selectedBox.style.height
+    });
+  }
+  function getElementSelector(element) {
+    if (!(element instanceof Element)) throw new Error('Argument must be a DOM element');
+    var segments = [];
+    var current = element;
+    while (current !== document.documentElement) {
+      var selector = '';
+      // 优先检查唯一ID
+      if (current.id && document.querySelectorAll("#".concat(current.id)).length === 1) {
+        segments.unshift("#".concat(current.id));
+        break; // ID唯一，无需继续向上
+      }
+
+      // 生成类名选择器（取第一个有效类名）
+      var classes = Array.from(current.classList).filter(function (c) {
+        return !c.startsWith('js-');
+      });
+      var className = classes.length > 0 ? ".".concat(classes[0]) : '';
+
+      // 生成位置索引（nth-child）
+      var tag = current.tagName.toLowerCase();
+      if (!className) {
+        var siblings = Array.from(current.parentNode.children);
+        var index = siblings.findIndex(function (el) {
+          return el === current;
+        }) + 1;
+        selector = "".concat(tag, ":nth-child(").concat(index, ")");
+      } else {
+        selector = className;
+      }
+      segments.unshift(selector);
+      current = current.parentElement;
+    }
+
+    // 处理根元素
+    if (current === document.documentElement) {
+      segments.unshift('html');
+    }
+    return segments.join(' > ');
+  }
+
+  // 获取元素文本内容
+  function getElementText(element) {
+    var _element$textContent;
+    if (element.tagName === "INPUT") {
+      return element.value || element.placeholder || "";
+    }
+    if (element.tagName === "TEXTAREA") {
+      return element.value || element.placeholder || "";
+    }
+    var text = ((_element$textContent = element.textContent) === null || _element$textContent === void 0 ? void 0 : _element$textContent.trim()) || "";
+    return text.length > 50 ? text.substring(0, 50) + "..." : text;
+  }
+
+  // 获取元素属性信息
+  function getElementAttributes(element) {
+    var attrs = {};
+    for (var i = 0; i < element.attributes.length; i++) {
+      var attr = element.attributes[i];
+      attrs[attr.name] = attr.value;
+    }
+    return attrs;
+  }
+
+  // 鼠标悬停事件处理
+  function handleMouseOver(e) {
+    if (!highlightEnabled) return;
+    var target = e.target;
+    if (!target || target === overlay || target === highlightBox || target === tagLabel || target === selectedBox || target === selectedLabel) {
+      return;
+    }
+
+    // 避免高亮 html 和 body 元素
+    if (target === document.documentElement || target === document.body) {
+      return;
+    }
+
+    // 如果是已选中的元素，不显示悬停高亮
+    if (target === selectedElement) {
+      highlightBox.style.display = "none";
+      tagLabel.style.display = "none";
+      return;
+    }
+    var rect = target.getBoundingClientRect();
+    var selector = getElementSelector(target);
+    var text = getElementText(target);
+    var attributes = getElementAttributes(target);
+
+    // 更新悬停高亮框位置
+    highlightBox.style.display = "block";
+    highlightBox.style.left = "".concat(rect.left - 2, "px");
+    highlightBox.style.top = "".concat(rect.top - 2, "px");
+    highlightBox.style.width = "".concat(rect.width + 4, "px");
+    highlightBox.style.height = "".concat(rect.height + 4, "px");
+
+    // 更新标签位置和内容
+    tagLabel.style.display = "block";
+    tagLabel.textContent = "<".concat(target.tagName.toLowerCase(), ">");
+
+    // 计算标签位置，确保不超出视窗
+    var labelTop = rect.top - 22;
+    var labelLeft = rect.left;
+
+    // 如果标签会超出顶部，显示在元素下方
+    if (labelTop < 0) {
+      labelTop = rect.bottom + 5;
+    }
+
+    // 如果标签会超出右侧，向左调整
+    if (labelLeft + tagLabel.offsetWidth > window.innerWidth) {
+      labelLeft = window.innerWidth - tagLabel.offsetWidth - 5;
+    }
+    tagLabel.style.left = "".concat(Math.max(0, labelLeft), "px");
+    tagLabel.style.top = "".concat(labelTop, "px");
+
+    // 发送消息到父窗口
+    var elementInfo = {
+      tagName: target.tagName.toLowerCase(),
+      rect: {
+        left: rect.left,
+        top: rect.top,
+        right: rect.right,
+        bottom: rect.bottom,
+        width: rect.width,
+        height: rect.height,
+        x: rect.x,
+        y: rect.y
+      },
+      selector: selector,
+      text: text,
+      attributes: attributes,
+      url: window.location.href,
+      path: window.location.pathname,
+      timestamp: Date.now()
+    };
+    try {
+      window.parent.postMessage({
+        type: "iframe-element-hover",
+        data: elementInfo,
+        source: "iframe-highlight-injector"
+      }, "*");
+    } catch (error) {
+      console.warn("无法发送消息到父窗口:", error);
+    }
+  }
+
+  // 鼠标离开事件处理
+  function handleMouseOut(e) {
+    if (!highlightEnabled) return;
+    var relatedTarget = e.relatedTarget;
+
+    // 如果鼠标移动到高亮相关元素上，不隐藏高亮
+    if (relatedTarget && (relatedTarget === highlightBox || relatedTarget === tagLabel || relatedTarget === overlay || relatedTarget === selectedBox || relatedTarget === selectedLabel)) {
+      return;
+    }
+    highlightBox.style.display = "none";
+    tagLabel.style.display = "none";
+    try {
+      window.parent.postMessage({
+        type: "iframe-element-hover",
+        data: null,
+        source: "iframe-highlight-injector"
+      }, "*");
+    } catch (error) {
+      console.warn("无法发送消息到父窗口:", error);
+    }
+  }
+
+  // 点击事件处理
+  function handleClick(e) {
+    var target = e.target;
+    if (!target || target === overlay || target === highlightBox || target === tagLabel || target === selectedBox || target === selectedLabel) {
+      return;
+    }
+
+    // 避免处理 html 和 body 元素
+    if (target === document.documentElement || target === document.body) {
+      return;
+    }
+
+    // 检查是否是交互元素，这些元素需要保留默认行为
+    var isInteractiveElement = ['input', 'textarea', 'select', 'button', 'a'].includes(target.tagName.toLowerCase());
+
+    // 如果高亮功能启用，对于非交互元素阻止默认行为和事件传播
+    if (highlightEnabled) {
+      e.preventDefault();
+      e.stopPropagation();
+    }
+    var rect = target.getBoundingClientRect();
+    var selector = getElementSelector(target);
+    var text = getElementText(target);
+    var attributes = getElementAttributes(target);
+    console.log("Element clicked:", {
+      tagName: target.tagName,
+      selector: selector,
+      rect: rect
+    });
+
+    // 立即更新选中高亮
+    updateSelectedHighlight(target);
+
+    // 隐藏悬停高亮，因为现在是选中状态
+    highlightBox.style.display = "none";
+    tagLabel.style.display = "none";
+    var elementInfo = {
+      tagName: target.tagName.toLowerCase(),
+      rect: {
+        left: rect.left,
+        top: rect.top,
+        right: rect.right,
+        bottom: rect.bottom,
+        width: rect.width,
+        height: rect.height,
+        x: rect.x,
+        y: rect.y
+      },
+      selector: selector,
+      text: text,
+      attributes: attributes,
+      url: window.location.href,
+      path: window.location.pathname,
+      timestamp: Date.now()
+    };
+    try {
+      window.parent.postMessage({
+        type: "iframe-element-click",
+        data: elementInfo,
+        source: "iframe-highlight-injector"
+      }, "*");
+    } catch (error) {
+      console.warn("无法发送消息到父窗口:", error);
+    }
+  }
+
+  // 监听来自父窗口的消息
+  function handleParentMessage(event) {
+    console.log("Received message from parent:", event.data);
+    if (event.data.type === "iframe-highlight-toggle") {
+      var enabled = event.data.enabled;
+      console.log("Highlight toggle:", enabled);
+      if (enabled) {
+        enableHighlight();
+      } else {
+        disableHighlight();
+      }
+    } else if (event.data.type === "enable-iframe-highlight") {
+      console.log("Enable iframe highlight");
+      enableHighlight();
+    } else if (event.data.type === "disable-iframe-highlight") {
+      console.log("Disable iframe highlight");
+      disableHighlight();
+    } else if (event.data.type === "toggle-iframe-highlight") {
+      var _enabled = event.data.enabled !== undefined ? event.data.enabled : !highlightEnabled;
+      console.log("Toggle iframe highlight to:", _enabled);
+      if (_enabled) {
+        enableHighlight();
+      } else {
+        disableHighlight();
+      }
+    } else if (event.data.type === "update-selected-element") {
+      var selector = event.data.selector;
+      console.log("Update selected element with selector:", selector);
+      if (selector) {
+        try {
+          var element = document.querySelector(selector);
+          console.log("Found element by selector:", element);
+          updateSelectedHighlight(element);
+        } catch (error) {
+          console.warn("Failed to select element:", error);
+          updateSelectedHighlight(null);
+        }
+      } else {
+        updateSelectedHighlight(null);
+      }
+    } else if (event.data.type === "clear-selected-element") {
+      console.log("Clear selected element");
+      updateSelectedHighlight(null);
+    }
+  }
+
+  // 启用高亮功能
+  function enableHighlight() {
+    console.log("Enabling highlight");
+    document.addEventListener("mouseover", handleMouseOver, true);
+    document.addEventListener("mouseout", handleMouseOut, true);
+    document.addEventListener("click", handleClick, true);
+    highlightEnabled = true;
+    overlay.style.display = "block";
+  }
+
+  // 禁用高亮功能
+  function disableHighlight() {
+    console.log("Disabling highlight");
+    highlightEnabled = false;
+    // 保持事件监听器，但通过 highlightEnabled 变量控制行为
+    // 这样可以保留选中状态的显示
+    highlightBox.style.display = "none";
+    tagLabel.style.display = "none";
+    // 不隐藏 selectedBox 和 selectedLabel，保留选中状态
+  }
+
+  // 完全禁用高亮功能（移除所有监听器）
+  function fullyDisableHighlight() {
+    console.log("Fully disabling highlight");
+    highlightEnabled = false;
+    document.removeEventListener("mouseover", handleMouseOver, true);
+    document.removeEventListener("mouseout", handleMouseOut, true);
+    document.removeEventListener("click", handleClick, true);
+    overlay.style.display = "none";
+    highlightBox.style.display = "none";
+    tagLabel.style.display = "none";
+    selectedBox.style.display = "none";
+    selectedLabel.style.display = "none";
+  }
+
+  // 添加事件监听
+  enableHighlight();
+  window.addEventListener("message", handleParentMessage);
+
+  // 暴露全局函数供外部调用
+  window.__iframeHighlightControl = {
+    enable: enableHighlight,
+    disable: disableHighlight,
+    fullyDisable: fullyDisableHighlight,
+    isEnabled: function isEnabled() {
+      return highlightEnabled;
+    },
+    getSelectedElement: function getSelectedElement() {
+      return selectedElement;
+    },
+    updateSelected: updateSelectedHighlight,
+    // 通过消息发送开关控制
+    sendToggleMessage: function sendToggleMessage(enabled) {
+      window.parent.postMessage({
+        type: 'iframe-highlight-status',
+        enabled: enabled || highlightEnabled,
+        source: 'iframe-highlight-injector'
+      }, '*');
+    }
+  };
+
+  // 通知父窗口脚本已加载
+  try {
+    window.parent.postMessage({
+      type: "iframe-highlight-ready",
+      data: {
+        url: window.location.href,
+        userAgent: navigator.userAgent,
+        timestamp: Date.now()
+      },
+      source: "iframe-highlight-injector"
+    }, "*");
+  } catch (error) {
+    console.warn("无法发送就绪消息到父窗口:", error);
+  }
+
+  // 清理函数
+  window.__iframeHighlightCleanup = function () {
+    fullyDisableHighlight();
+    window.removeEventListener("message", handleParentMessage);
+    if (overlay.parentElement) {
+      overlay.parentElement.removeChild(overlay);
+    }
+    delete window.__iframeHighlightInitialized;
+    delete window.__iframeHighlightCleanup;
+  };
+})();
+
+</script>
+</body>
+</html>
