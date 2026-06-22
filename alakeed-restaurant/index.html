@@ -235,201 +235,678 @@
                 </div>
             </div>
 
-            <!-- أزرار تصفية القائمة -->
-            <div class="menu-filters" data-aos="fade-up" data-aos-delay="100">
-                <button class="filter-btn active" data-filter="all">الكل</button>
-                <button class="filter-btn" data-filter="bizza">بيتزا</button>
-                <button class="filter-btn" data-filter="appetizers">مناقيش</button>
-                <button class="filter-btn" data-filter="sandwiches">سناكس</button>
-              <!--  <button class="filter-btn" data-filter="desserts">الحلويات</button>  -->
-            </div>
+          <!-- أزرار تصفية القائمة -->
+<div class="menu-filters" data-aos="fade-up" data-aos-delay="100">
+    <button class="filter-btn active" data-filter="all">الكل</button>
+
+    <!-- المناقيش -->
+    <button class="filter-btn" data-filter="manakish-cheese">مناقيش الجبن</button>
+    <button class="filter-btn" data-filter="manakish-zaatar">مناقيش الزعتر</button>
+    <button class="filter-btn" data-filter="manakish-meat">مناقيش اللحوم</button>
+    <button class="filter-btn" data-filter="manakish-chicken">مناقيش الدجاج</button>
+
+    <!-- البيتزا -->
+    <button class="filter-btn" data-filter="pizza-cheese">بيتزا الجبن والخضار</button>
+    <button class="filter-btn" data-filter="pizza-meat">بيتزا اللحوم</button>
+    <button class="filter-btn" data-filter="pizza-chicken">بيتزا الدجاج والبيتزا الخاصة</button>
+</div>
 
             <!-- شبكة بطاقات المنتجات -->
             <div class="menu-grid">
-                <!-- 1. كباب حلبي -->
-                <div class="menu-card" data-category="bizza" data-aos="fade-up">
-                    <div class="menu-image">
-                        <!-- ⚠️ استبدل src بصورة المنتج لاحقاً -->
-                        <img src="#" alt="كباب حلبي" loading="lazy">
-                        <span class="menu-badge">الأكثر طلباً</span>
-                    </div>
-                    <div class="menu-info">
-                        <h3>كباب حلبي</h3>
-                        <p>لحم غنم مفروم طازج مع بهارات حلب الأصلية، مشوي على الفحم</p>
-                        <div class="menu-footer">
-                            <span class="menu-price">120,000 <small>ل.س</small></span>
-                            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
-                        </div>
-                    </div>
-                </div>
+               <!-- جبنة رومي -->
+<div class="menu-card" data-category="manakish-cheese" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="جبنة رومي" loading="lazy">
+        <span class="menu-badge">الأكثر طلباً</span>
+    </div>
+    <div class="menu-info">
+        <h3>جبنة رومي</h3>
+        <p>جبنة رومي غنية بالنكهة مخبوزة على عجينة شامية طازجة.</p>
+        <div class="menu-footer">
+            <span class="menu-price">23 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
 
-                <!-- 2. شيش طاووق -->
-                <div class="menu-card" data-category="bizza" data-aos="fade-up" data-aos-delay="50">
-                    <div class="menu-image">
-                        <img src="#" alt="شيش طاووق" loading="lazy">
-                    </div>
-                    <div class="menu-info">
-                        <h3>شيش طاووق</h3>
-                        <p>دجاج متبّل باللبن والبهارات، مشوي على الفحم حتى الكمال</p>
-                        <div class="menu-footer">
-                            <span class="menu-price">95,000 <small>ل.س</small></span>
-                            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
-                        </div>
-                    </div>
-                </div>
+<!-- جبنة سورية -->
+<div class="menu-card" data-category="manakish-cheese" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1514326640560-7d063ef2aed5" alt="جبنة سورية" loading="lazy">
+    </div>
+    <div class="menu-info">
+        <h3>جبنة سورية</h3>
+        <p>جبنة سورية أصلية بطعم غني وقوام كريمي شهي.</p>
+        <div class="menu-footer">
+            <span class="menu-price">30 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
 
-                <!-- 3. مشاوي مشكلة -->
-                <div class="menu-card" data-category="bizza" data-aos="fade-up" data-aos-delay="100">
-                    <div class="menu-image">
-                        <img src="#" alt="مشاوي مشكلة" loading="lazy">
-                        <span class="menu-badge">عروض</span>
-                    </div>
-                    <div class="menu-info">
-                        <h3>مشاوي مشكلة</h3>
-                        <p>تشكيلة فاخرة من اللحوم المشوية: كباب، شيش، ريش، دجاج</p>
-                        <div class="menu-footer">
-                            <span class="menu-price">250,000 <small>ل.س</small></span>
-                            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
-                        </div>
-                    </div>
-                </div>
+<!-- جبنة سورية مع ميرندا -->
+<div class="menu-card" data-category="manakish-cheese" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1514326640560-7d063ef2aed5" alt="جبنة سورية مع ميرندا" loading="lazy">
+    </div>
+    <div class="menu-info">
+        <h3>جبنة سورية مع ميرندا</h3>
+        <p>منقوشة جبنة سورية مع عبوة ميرندا باردة.</p>
+        <div class="menu-footer">
+            <span class="menu-price">40 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
 
-                <!-- 4. فتوش -->
-                <div class="menu-card" data-category="appetizers" data-aos="fade-up" data-aos-delay="150">
-                    <div class="menu-image">
-                        <img src="assets/محمرة.jpg" alt="فتوش" loading="lazy">
-                    </div>
-                    <div class="menu-info">
-                        <h3>فتوش</h3>
-                        <p>سلطة شامية بالخضار الطازجة والخبز المحمص والخلطة السرية</p>
-                        <div class="menu-footer">
-                            <span class="menu-price">25,000 <small>ل.س</small></span>
-                            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
-                        </div>
-                    </div>
-                </div>
+<!-- جبنة سورية صغيرة -->
+<div class="menu-card" data-category="manakish-cheese" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1514326640560-7d063ef2aed5" alt="جبنة سورية صغيرة" loading="lazy">
+    </div>
+    <div class="menu-info">
+        <h3>جبنة سورية صغيرة</h3>
+        <p>الحجم الصغير من المنقوشة السورية المميزة.</p>
+        <div class="menu-footer">
+            <span class="menu-price">20 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
 
-                <!-- 5. تبولة -->
-                <div class="menu-card" data-category="appetizers" data-aos="fade-up">
-                    <div class="menu-image">
-                        <img src="assets/زعتر.jpg" alt="تبولة" loading="lazy">
-                    </div>
-                    <div class="menu-info">
-                        <h3>تبولة</h3>
-                        <p>برغل ناعم مع البقدونس، الطماطم، النعناع وعصير الليمون الطازج</p>
-                        <div class="menu-footer">
-                            <span class="menu-price">22,000 <small>ل.س</small></span>
-                            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
-                        </div>
-                    </div>
-                </div>
+<!-- جبنة مع زعتر -->
+<div class="menu-card" data-category="manakish-cheese" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="جبنة مع زعتر" loading="lazy">
+    </div>
+    <div class="menu-info">
+        <h3>جبنة مع زعتر</h3>
+        <p>مزيج الجبنة الذائبة مع الزعتر البلدي وزيت الزيتون.</p>
+        <div class="menu-footer">
+            <span class="menu-price">25 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
 
-                <!-- 6. حمص -->
-                <div class="menu-card" data-category="appetizers" data-aos="fade-up" data-aos-delay="50">
-                    <div class="menu-image">
-                        <img src="#" alt="حمص" loading="lazy">
-                    </div>
-                    <div class="menu-info">
-                        <h3>حمص بالطحينة</h3>
-                        <p>حمص كريمي بطحينة السمسم وزيت الزيتون البكر</p>
-                        <div class="menu-footer">
-                            <span class="menu-price">20,000 <small>ل.س</small></span>
-                            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
-                        </div>
-                    </div>
-                </div>
+<!-- محمرة مع موزاريلا -->
+<div class="menu-card" data-category="manakish-cheese" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="محمرة مع موزاريلا" loading="lazy">
+    </div>
+    <div class="menu-info">
+        <h3>محمرة مع موزاريلا</h3>
+        <p>محمرة شامية حارة مع طبقة غنية من جبنة الموزاريلا.</p>
+        <div class="menu-footer">
+            <span class="menu-price">35 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
 
-                <!-- 7. شاورما لحم -->
-                <div class="menu-card" data-category="sandwiches" data-aos="fade-up" data-aos-delay="100">
-                    <div class="menu-image">
-                        <img src="#" alt="شاورما لحم" loading="lazy">
-                        <span class="menu-badge">مميز</span>
-                    </div>
-                    <div class="menu-info">
-                        <h3>شاورما لحم</h3>
-                        <p>شاورما لحم غنم بصوص الثوم والخضار، مقدمة في خبز صاج طازج</p>
-                        <div class="menu-footer">
-                            <span class="menu-price">35,000 <small>ل.س</small></span>
-                            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
-                        </div>
-                    </div>
-                </div>
+<!-- منقوشة زيتون -->
+<div class="menu-card" data-category="manakish-cheese" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002" alt="منقوشة زيتون" loading="lazy">
+    </div>
+    <div class="menu-info">
+        <h3>منقوشة زيتون</h3>
+        <p>زيتون أسود وأخضر مع جبنة موزاريلا شهية.</p>
+        <div class="menu-footer">
+            <span class="menu-price">30 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
 
-                <!-- 8. شاورما دجاج -->
-                <div class="menu-card" data-category="sandwiches" data-aos="fade-up" data-aos-delay="150">
-                    <div class="menu-image">
-                        <img src="#" alt="شاورما دجاج" loading="lazy">
-                    </div>
-                    <div class="menu-info">
-                        <h3>شاورما دجاج</h3>
-                        <p>شرائح دجاج متبلة بالبهارات الشرقية مع خضار وصوص خاص</p>
-                        <div class="menu-footer">
-                            <span class="menu-price">30,000 <small>ل.س</small></span>
-                            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
-                        </div>
-                    </div>
-                </div>
+<!-- منقوشة كرانشي -->
+<div class="menu-card" data-category="manakish-cheese" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="منقوشة كرانشي" loading="lazy">
+        <span class="menu-badge">جديد</span>
+    </div>
+    <div class="menu-info">
+        <h3>منقوشة كرانشي</h3>
+        <p>جبنة موزاريلا مع طبقة مقرمشة ونكهة خاصة.</p>
+        <div class="menu-footer">
+            <span class="menu-price">40 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
 
-                <!-- 9. مناقيش -->
-                <div class="menu-card" data-category="sandwiches" data-aos="fade-up">
-                    <div class="menu-image">
-                        <img src="#" alt="مناقيش" loading="lazy">
-                    </div>
-                    <div class="menu-info">
-                        <h3>مناقيش</h3>
-                        <p>عجينة طازجة محشوة بالزعتر الأخضر أو اللحم المفروم أو الجبنة</p>
-                        <div class="menu-footer">
-                            <span class="menu-price">18,000 <small>ل.س</small></span>
-                            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
-                        </div>
-                    </div>
-                </div>
+<!-- شيش + موزاريلا -->
+<div class="menu-card" data-category="manakish-cheese" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1520201163981-8cc95007dd2e" alt="شيش موزاريلا" loading="lazy">
+    </div>
+    <div class="menu-info">
+        <h3>شيش + موزاريلا</h3>
+        <p>قطع شيش طاووق متبلة مع جبنة موزاريلا ذائبة.</p>
+        <div class="menu-footer">
+            <span class="menu-price">50 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
 
-                <!-- 10. كبة شامية -->
-                <div class="menu-card" data-category="appetizers" data-aos="fade-up" data-aos-delay="50">
-                    <div class="menu-image">
-                        <img src="#" alt="كبة شامية" loading="lazy">
-                    </div>
-                    <div class="menu-info">
-                        <h3>كبة شامية</h3>
-                        <p>أقراص البرغل المحشوة باللحم المفروم والصنوبر المحمص</p>
-                        <div class="menu-footer">
-                            <span class="menu-price">40,000 <small>ل.س</small></span>
-                            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
-                        </div>
-                    </div>
-                </div>
+<!-- المكسيكان + موزاريلا -->
+<div class="menu-card" data-category="manakish-cheese" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="المكسيكان موزاريلا" loading="lazy">
+    </div>
+    <div class="menu-info">
+        <h3>المكسيكان + موزاريلا</h3>
+        <p>خلطة مكسيكية حارة مع جبنة موزاريلا غنية.</p>
+        <div class="menu-footer">
+            <span class="menu-price">55 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+<!-- زعتر -->
+<div class="menu-card" data-category="manakish-zaatar" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff" alt="زعتر" loading="lazy">
+        <span class="menu-badge">شامي أصيل</span>
+    </div>
+    <div class="menu-info">
+        <h3>زعتر</h3>
+        <p>زعتر بلدي مع زيت الزيتون على الطريقة الشامية التقليدية.</p>
+        <div class="menu-footer">
+            <span class="menu-price">20 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
 
-                <!-- 11. عصائر طبيعية -->
-                <div class="menu-card" data-category="desserts" data-aos="fade-up" data-aos-delay="100">
-                    <div class="menu-image">
-                        <img src="#" alt="عصائر طبيعية" loading="lazy">
-                    </div>
-                    <div class="menu-info">
-                        <h3>عصائر طبيعية</h3>
-                        <p>تشكيلة منعشة من العصائر الطازجة: برتقال، ليمون، رمان، لوز</p>
-                        <div class="menu-footer">
-                            <span class="menu-price">15,000 <small>ل.س</small></span>
-                            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
-                        </div>
-                    </div>
-                </div>
+<!-- زعتر مع خضار -->
+<div class="menu-card" data-category="manakish-zaatar" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="زعتر مع خضار" loading="lazy">
+    </div>
+    <div class="menu-info">
+        <h3>زعتر مع خضار</h3>
+        <p>زعتر بلدي مع تشكيلة خضار طازجة ونكهة مميزة.</p>
+        <div class="menu-footer">
+            <span class="menu-price">23 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
 
-                <!-- 12. حلويات شرقية -->
-                <div class="menu-card" data-category="desserts" data-aos="fade-up" data-aos-delay="150">
-                    <div class="menu-image">
-                        <img src="#" alt="حلويات شرقية" loading="lazy">
-                        <span class="menu-badge">مميز</span>
-                    </div>
-                    <div class="menu-info">
-                        <h3>حلويات شرقية</h3>
-                        <p>تشكيلة فاخرة: بقلاوة، كنافة، مهلبية، معكرون، قطايف</p>
-                        <div class="menu-footer">
-                            <span class="menu-price">30,000 <small>ل.س</small></span>
-                            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
-                        </div>
-                    </div>
-                </div>
+<!-- زعتر مع جبنة -->
+<div class="menu-card" data-category="manakish-zaatar" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="زعتر مع جبنة" loading="lazy">
+    </div>
+    <div class="menu-info">
+        <h3>زعتر مع جبنة</h3>
+        <p>مزيج مثالي من الزعتر البلدي والجبنة الذائبة.</p>
+        <div class="menu-footer">
+            <span class="menu-price">25 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- لحم مفروم -->
+<div class="menu-card" data-category="manakish-meat" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947" alt="لحم مفروم" loading="lazy">
+        <span class="menu-badge">الأكثر طلباً</span>
+    </div>
+    <div class="menu-info">
+        <h3>لحم مفروم</h3>
+        <p>لحم بقري مفروم متبل بالبهارات الشامية ومخبوز على عجينة طازجة.</p>
+        <div class="menu-footer">
+            <span class="menu-price">35 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- لحم مع موزاريلا -->
+<div class="menu-card" data-category="manakish-meat" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="لحم مع موزاريلا" loading="lazy">
+    </div>
+    <div class="menu-info">
+        <h3>لحم مع موزاريلا</h3>
+        <p>لحم مفروم متبل مع طبقة غنية من جبنة الموزاريلا الذائبة.</p>
+        <div class="menu-footer">
+            <span class="menu-price">45 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- بسطرمة مع موزاريلا -->
+<div class="menu-card" data-category="manakish-meat" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f" alt="بسطرمة مع موزاريلا" loading="lazy">
+    </div>
+    <div class="menu-info">
+        <h3>بسطرمة مع موزاريلا</h3>
+        <p>شرائح بسطرمة مدخنة مع جبنة موزاريلا وصوص خاص.</p>
+        <div class="menu-footer">
+            <span class="menu-price">50 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- سجق مع موزاريلا -->
+<div class="menu-card" data-category="manakish-meat" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" alt="سجق مع موزاريلا" loading="lazy">
+        <span class="menu-badge">حار</span>
+    </div>
+    <div class="menu-info">
+        <h3>سجق مع موزاريلا</h3>
+        <p>سجق شرقي متبل مع جبنة موزاريلا ونكهة مدخنة مميزة.</p>
+        <div class="menu-footer">
+            <span class="menu-price">50 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- بيبروني مع موزاريلا -->
+<div class="menu-card" data-category="manakish-meat" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e" alt="بيبروني مع موزاريلا" loading="lazy">
+    </div>
+    <div class="menu-info">
+        <h3>بيبروني مع موزاريلا</h3>
+        <p>شرائح بيبروني شهية مع جبنة موزاريلا ذائبة.</p>
+        <div class="menu-footer">
+            <span class="menu-price">55 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- لانشون مع موزاريلا -->
+<div class="menu-card" data-category="manakish-meat" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1521389508051-d7ffb5dc8f70" alt="لانشون مع موزاريلا" loading="lazy">
+    </div>
+    <div class="menu-info">
+        <h3>لانشون مع موزاريلا</h3>
+        <p>لانشون فاخر مع جبنة موزاريلا وصوص خاص.</p>
+        <div class="menu-footer">
+            <span class="menu-price">45 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- مكس لحوم -->
+<div class="menu-card" data-category="manakish-meat" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="مكس لحوم" loading="lazy">
+        <span class="menu-badge">مميز</span>
+    </div>
+    <div class="menu-info">
+        <h3>مكس لحوم</h3>
+        <p>تشكيلة فاخرة من اللحم والبسطرمة والسجق والبيبروني مع الموزاريلا.</p>
+        <div class="menu-footer">
+            <span class="menu-price">65 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+
+<!-- شيش -->
+<div class="menu-card" data-category="manakish-chicken" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd" alt="شيش طاووق" loading="lazy">
+        <span class="menu-badge">الأكثر طلباً</span>
+    </div>
+    <div class="menu-info">
+        <h3>شيش طاووق</h3>
+        <p>قطع دجاج متبلة بالبهارات الشامية ومشوية حتى الكمال.</p>
+        <div class="menu-footer">
+            <span class="menu-price">45 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- شيش + موزاريلا -->
+<div class="menu-card" data-category="manakish-chicken" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd" alt="شيش مع موزاريلا" loading="lazy">
+    </div>
+    <div class="menu-info">
+        <h3>شيش + موزاريلا</h3>
+        <p>شيش طاووق متبل مع طبقة غنية من جبنة الموزاريلا الذائبة.</p>
+        <div class="menu-footer">
+            <span class="menu-price">55 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- فاهيتا -->
+<div class="menu-card" data-category="manakish-chicken" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828" alt="فاهيتا" loading="lazy">
+        <span class="menu-badge">حار</span>
+    </div>
+    <div class="menu-info">
+        <h3>فاهيتا</h3>
+        <p>دجاج فاهيتا مع الفليفلة الملونة وصوص خاص بنكهة مميزة.</p>
+        <div class="menu-footer">
+            <span class="menu-price">55 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- مكس فراخ -->
+<div class="menu-card" data-category="manakish-chicken" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="مكس فراخ" loading="lazy">
+        <span class="menu-badge">مميز</span>
+    </div>
+    <div class="menu-info">
+        <h3>مكس فراخ</h3>
+        <p>تشكيلة دجاج فاخرة تضم شيش طاووق وفاهيتا مع موزاريلا وصوص خاص.</p>
+        <div class="menu-footer">
+            <span class="menu-price">65 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+
+<!-- بيتزا مارغريتا -->
+<div class="menu-card" data-category="pizza-cheese" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3" alt="بيتزا مارغريتا" loading="lazy">
+        <span class="menu-badge">الأكثر طلباً</span>
+    </div>
+    <div class="menu-info">
+        <h3>بيتزا مارغريتا</h3>
+        <p>صلصة طماطم إيطالية وجبنة موزاريلا أصلية مخبوزة على عجينة هشة.</p>
+        <div class="menu-footer">
+            <span class="menu-price">95 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- بيتزا خضار موزاريلا -->
+<div class="menu-card" data-category="pizza-cheese" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="بيتزا خضار موزاريلا" loading="lazy">
+    </div>
+    <div class="menu-info">
+        <h3>بيتزا خضار موزاريلا</h3>
+        <p>فليفلة ملونة وزيتون وفطر مع كمية وفيرة من جبنة الموزاريلا.</p>
+        <div class="menu-footer">
+            <span class="menu-price">100 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- بيتزا سويسيس -->
+<div class="menu-card" data-category="pizza-cheese" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38" alt="بيتزا سويسيس" loading="lazy">
+    </div>
+    <div class="menu-info">
+        <h3>بيتزا سويسيس</h3>
+        <p>مزيج فاخر من الجبن مع نكهة سويسرية مميزة وقوام كريمي غني.</p>
+        <div class="menu-footer">
+            <span class="menu-price">110 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- بيتزا المكسيكان -->
+<div class="menu-card" data-category="pizza-cheese" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="بيتزا المكسيكان" loading="lazy">
+        <span class="menu-badge">حار</span>
+    </div>
+    <div class="menu-info">
+        <h3>بيتزا المكسيكان</h3>
+        <p>فليفلة حارة وصوص مكسيكي خاص مع جبنة موزاريلا ذائبة.</p>
+        <div class="menu-footer">
+            <span class="menu-price">110 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- بيتزا مشكل لحوم -->
+<div class="menu-card" data-category="pizza-meat" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="بيتزا مشكل لحوم" loading="lazy">
+        <span class="menu-badge">الأكثر طلباً</span>
+    </div>
+    <div class="menu-info">
+        <h3>بيتزا مشكل لحوم</h3>
+        <p>تشكيلة فاخرة من اللحم والبسطرمة والسجق والبيبروني مع موزاريلا.</p>
+        <div class="menu-footer">
+            <span class="menu-price">120 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- بيتزا رومي مدخن -->
+<div class="menu-card" data-category="pizza-meat" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38" alt="بيتزا رومي مدخن" loading="lazy">
+    </div>
+    <div class="menu-info">
+        <h3>بيتزا رومي مدخن</h3>
+        <p>شرائح رومي مدخن مع جبنة موزاريلا وصوص البيتزا الخاص.</p>
+        <div class="menu-footer">
+            <span class="menu-price">115 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- بيتزا بيبروني -->
+<div class="menu-card" data-category="pizza-meat" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e" alt="بيتزا بيبروني" loading="lazy">
+    </div>
+    <div class="menu-info">
+        <h3>بيتزا بيبروني</h3>
+        <p>شرائح بيبروني شهية مع موزاريلا وصوص إيطالي غني.</p>
+        <div class="menu-footer">
+            <span class="menu-price">120 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- بيتزا سجق -->
+<div class="menu-card" data-category="pizza-meat" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" alt="بيتزا سجق" loading="lazy">
+        <span class="menu-badge">حار</span>
+    </div>
+    <div class="menu-info">
+        <h3>بيتزا سجق</h3>
+        <p>سجق شرقي متبل مع موزاريلا ونكهة مدخنة مميزة.</p>
+        <div class="menu-footer">
+            <span class="menu-price">115 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- بيتزا لحم مفروم -->
+<div class="menu-card" data-category="pizza-meat" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947" alt="بيتزا لحم مفروم" loading="lazy">
+    </div>
+    <div class="menu-info">
+        <h3>بيتزا لحم مفروم</h3>
+        <p>لحم بقري مفروم متبل بالبهارات الشامية مع جبنة موزاريلا.</p>
+        <div class="menu-footer">
+            <span class="menu-price">110 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+
+<!-- بيتزا تشكن باربكيو -->
+<div class="menu-card" data-category="pizza-chicken" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="بيتزا تشكن باربكيو" loading="lazy">
+        <span class="menu-badge">الأكثر طلباً</span>
+    </div>
+    <div class="menu-info">
+        <h3>بيتزا تشكن باربكيو</h3>
+        <p>قطع دجاج مشوية مع صوص الباربكيو المدخن وجبنة موزاريلا.</p>
+        <div class="menu-footer">
+            <span class="menu-price">120 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- بيتزا مشكل فراخ -->
+<div class="menu-card" data-category="pizza-chicken" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828" alt="بيتزا مشكل فراخ" loading="lazy">
+    </div>
+    <div class="menu-info">
+        <h3>بيتزا مشكل فراخ</h3>
+        <p>تشكيلة متنوعة من الدجاج المتبل مع موزاريلا وصوص خاص.</p>
+        <div class="menu-footer">
+            <span class="menu-price">125 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- بيتزا رانش -->
+<div class="menu-card" data-category="pizza-chicken" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3" alt="بيتزا رانش" loading="lazy">
+    </div>
+    <div class="menu-info">
+        <h3>بيتزا رانش</h3>
+        <p>دجاج طري مع صوص الرانش الكريمي وجبنة موزاريلا.</p>
+        <div class="menu-footer">
+            <span class="menu-price">125 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- بيتزا فاهيتا -->
+<div class="menu-card" data-category="pizza-chicken" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828" alt="بيتزا فاهيتا" loading="lazy">
+        <span class="menu-badge">حار</span>
+    </div>
+    <div class="menu-info">
+        <h3>بيتزا فاهيتا</h3>
+        <p>قطع دجاج فاهيتا مع الفليفلة الملونة وصوص مكسيكي مميز.</p>
+        <div class="menu-footer">
+            <span class="menu-price">130 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- بيتزا شاورما -->
+<div class="menu-card" data-category="pizza-chicken" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38" alt="بيتزا شاورما" loading="lazy">
+    </div>
+    <div class="menu-info">
+        <h3>بيتزا شاورما</h3>
+        <p>شاورما دجاج متبلة مع جبنة موزاريلا وصوص الثوم الخاص.</p>
+        <div class="menu-footer">
+            <span class="menu-price">130 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- بيتزا كرانشي -->
+<div class="menu-card" data-category="pizza-chicken" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="بيتزا كرانشي" loading="lazy">
+        <span class="menu-badge">مميز</span>
+    </div>
+    <div class="menu-info">
+        <h3>بيتزا كرانشي</h3>
+        <p>بيتزا بقطع دجاج مقرمشة مع جبنة موزاريلا وصوص خاص.</p>
+        <div class="menu-footer">
+            <span class="menu-price">135 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- بيتزا ماغنوم أورانج -->
+<div class="menu-card" data-category="pizza-chicken" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="بيتزا ماغنوم أورانج" loading="lazy">
+        <span class="menu-badge">جديد</span>
+    </div>
+    <div class="menu-info">
+        <h3>بيتزا ماغنوم أورانج</h3>
+        <p>خلطة خاصة من الدجاج مع صوص البرتقال الحلو الحار.</p>
+        <div class="menu-footer">
+            <span class="menu-price">140 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- بيتزا برجر بيج تيستي -->
+<div class="menu-card" data-category="pizza-chicken" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="بيتزا برجر بيج تيستي" loading="lazy">
+        <span class="menu-badge">مميز</span>
+      </div>
+      <div class="menu-info">
+        <h3>بيتزا برجر بيج تيستي</h3>
+        <p>نكهة البرجر الشهير مع الجبن والصوص الخاص على عجينة بيتزا.</p>
+        <div class="menu-footer">
+            <span class="menu-price">145 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- بيتزا تشكن دورتيوس -->
+<div class="menu-card" data-category="pizza-chicken" data-aos="fade-up">
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="بيتزا تشكن دورتيوس" loading="lazy">
+        <span class="menu-badge">جديد</span>
+     </div>
+     <div class="menu-info">
+        <h3>بيتزا تشكن دورتيوس</h3>
+        <p>قطع دجاج مع رقائق دوريتوس المقرمشة وجبنة موزاريلا.</p>
+        <div class="menu-footer">
+            <span class="menu-price">145 <small>ج.م</small></span>
+            <button class="add-cart"><i class="fas fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+
             </div>
         </div>
     </section>
